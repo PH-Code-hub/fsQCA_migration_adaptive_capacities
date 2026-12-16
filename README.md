@@ -1,0 +1,1 @@
+# fsQCA_migration_adaptive_capacities
